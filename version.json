@@ -1,0 +1,10 @@
+{
+  "producto": "SENALIZADOR_SEMAFORIZADOR",
+  "version": "1.6.0",
+  "paleta": "1.6.0",
+  "fecha": "2026-12-14",
+  "zip": "entrega.zip",
+  "sha256": "2c18d1de73271873c9808f29b56e3f588a29e754465ed5092f9e615b7aa5f342",
+  "notas": "Entrega inicial SEMAF (paleta 1.6.0, modulos cifrados).",
+  "firma": "4t25PjG6fPAvauk/6luCncrC3/eaVvqFyNSsMpmR5YT8zBTSBmxkaODST05/T5yTzIns+0aTSneqsMR2Kieq6A=="
+}
